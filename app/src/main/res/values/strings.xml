@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LiftLog</string>
+    <string name="app_title">LiftLog - Strength Tracker</string>
+
+    <!-- Main -->
+    <string name="last_workout_default">Last workout: none logged yet.</string>
+    <string name="btn_log_workout">Log Workout</string>
+    <string name="btn_history">View History</string>
+    <string name="btn_profile">Profile and Settings</string>
+
+    <!-- Log Workout -->
+    <string name="log_workout_title">Log Workout</string>
+    <string name="hint_exercise">Exercise name (for example Bench)</string>
+    <string name="hint_sets">Sets</string>
+    <string name="hint_reps">Reps</string>
+    <string name="hint_weight">Weight</string>
+    <string name="btn_save_workout">Save Workout</string>
+
+    <!-- Profile -->
+    <string name="profile_title">My Profile and Theme</string>
+    <string name="hint_name">Enter your first name</string>
+    <string name="label_units">Preferred units:</string>
+    <string name="label_theme">Theme color:</string>
+    <string name="btn_save_profile">Save Profile</string>
+    <string name="btn_test_notification">Send Test Reminder</string>
+
+    <!-- History -->
+    <string name="history_title">Workout History</string>
+
+    <!-- Spinner arrays -->
+    <string-array name="unit_options">
+        <item>Pounds (lb)</item>
+        <item>Kilograms (kg)</item>
+    </string-array>
+
+    <string-array name="theme_options">
+        <item>Blue</item>
+        <item>Green</item>
+        <item>Orange</item>
+    </string-array>
+
+    <!-- Messages -->
+    <string name="welcome_format">Welcome back, %1$s!</string>
+    <string name="welcome_default">Welcome to LiftLog!</string>
+    <string name="toast_profile_saved">Profile saved.</string>
+    <string name="toast_workout_saved">Workout saved.</string>
+
+    <!-- Error messages - no apostrophes or special characters -->
+    <string name="error_name_required">Name cannot be empty.</string>
+    <string name="error_exercise_required">Exercise is required.</string>
+    <string name="error_sets_required">Sets is required.</string>
+    <string name="error_reps_required">Reps is required.</string>
+    <string name="error_weight_required">Weight is required.</string>
+
+    <!-- Notification -->
+    <string name="notification_title">LiftLog Reminder</string>
+    <string name="notification_text">Time to train and log your workout.</string>
+</resources>
